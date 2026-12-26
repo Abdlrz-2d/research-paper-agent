@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fictional-0",
+    "title": "Concept drift detection in streams",
+    "summary": "Synthetic record for offline search testing only."
+  },
+  {
+    "id": "fictional-1",
+    "title": "Concept drift with delayed labels",
+    "summary": "Synthetic record for offline search testing only."
+  },
+  {
+    "id": "fictional-2",
+    "title": "Concept monitoring in time series",
+    "summary": "Synthetic record for offline search testing only."
+  },
+  {
+    "id": "fictional-3",
+    "title": "Visual representation learning",
+    "summary": "Synthetic record for offline search testing only."
+  }
+]
